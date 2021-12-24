@@ -30,4 +30,13 @@ Follow the instructions below to get started:
 4. Build the project.
 5. Create your first scenario. 
 
+***
+
+### Writing custom steps
+
+1. Create a Class Library Project.
+2. Add one or more libraries (Molder.*) with api.
+3. Build the project.
+4. Create your first steps. 
+
 
