@@ -1,2 +1,3 @@
 - [[Home]]
-- [APIs](https://github.com/alfa-laboratory/Molder/wiki/APIs)
+- [[APIs]]
+   - [[Molder]]
