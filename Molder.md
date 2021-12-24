@@ -8,7 +8,7 @@ To interact with libraries, they are divided into two main entities: core and ex
 > using add-ons from SpecFlow
 
 ## Usage
-### Writing test scenarios
+### > for testing
 
 Follow the instructions below to get started:
 1. Create a Unit Test Project.
@@ -32,7 +32,7 @@ Follow the instructions below to get started:
 
 ***
 
-### Writing custom steps
+### > for writing custom steps
 
 1. Create a Class Library Project.
 2. Add one or more libraries (Molder.*) with api.
