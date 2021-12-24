@@ -1,1 +1,0 @@
-## Welcome to the AlfaBank.AFT.Core.Library wiki!
